@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Producten</title>
-    <link rel="icon" type="image/png" sizes="32x32" href="/media/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="../media/favicon.ico">
 </head>
 <body>
 <h1>Producten Pagina</h1>
@@ -11,11 +11,19 @@
     <nav>
         <h2>Menu</h2>
         <img src="/media/ImgLogoDark.png" alt="Logo">
-        <a href="HomePagina.html">Home</a>
-        <a href="ProductenPagina.html">Producten</a>
-        <a href="ProductDetailPagina.html">Personalisering</a>
-        <a href="">FAQ</a>
-        <a href="">Contact</a>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="ProductenPagina.html">Producten</a>
+                <ul>
+                    <li><a href="">Shinken</a></li>
+                    <li><a href="">Iaito</a></li>
+                    <li><a href="">Bokken</a></li>
+                </ul>
+            </li>
+            <li><a href="">Personalisering</a></li>
+            <li><a href="">FAQ</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
     </nav>
     <img src="/media/ImgBanner.png" alt="Banner">
 </header>
@@ -34,25 +42,41 @@
         <section>
             <h3>Shinken / Scherp blad</h3>
             <figure>
-<!--                TODO-->
                 <img src="/media/RedDragonKatanaThumbnail.png" alt="Red Dragon Thumbnail" usemap="#image-map">
                 <map name="image-map">
-                    <area alt="" href="/html/ProductDetailPagina.html" shape="default">
+                    <area alt="" href="ProductDetailPagina.html" shape="default">
                 </map>
-                <img src="/media/RedDragonKatanaThumbnail.png" alt="">
+                <figcaption>Red Dragon 20999,99 EUR</figcaption>
+            </figure>
+            <figure>
+                <img src="/media/BurningSunStrikeKatanaThumbnail.png" alt="Burning Sun Strike Katana Thumbnail">
+                <figcaption>Burning Sun Strike 10999,99 EUR</figcaption>
             </figure>
         </section>
         <section>
             <h3>Iaito / ongeslepen blad</h3>
+            <!--            <figure>-->
+            <!--                <img src="/media/StormBreakerKatanaThumbnail.png" alt="Storm Breaker Katana Thumbnail">-->
+            <!--                <figcaption>Storm Breaker 399,99 EUR</figcaption>-->
+            <!--            </figure>-->
             <figure>
-                <img src="/media/RedDragonKatanaThumbnail.png" alt="">
-                <img src="/media/RedDragonKatanaThumbnail.png" alt="">
-                <img src="/media/RedDragonKatanaThumbnail.png" alt=""></figure>
+                <img src="/media/DemonConquerorKatanaThumbnail.png" alt="Demon Conqueror Katana Thumbnail">
+                <figcaption>Demon Conqueror 999,99 EUR</figcaption>
+            </figure>
+            <figure>
+                <img src="/media/EnmaZoroKatanaThumbnail.png" alt="Enma Zoro Katana Thumbnail">
+                <figcaption>Enma Zoro 199,99 EUR</figcaption>
+            </figure>
         </section>
         <section>
             <h3>bokken / houten blad</h3>
             <figure>
-                <img src="/media/RedDragonKatanaThumbnail.png" alt="">
+                <img src="/media/BringerOfTheMoonKatanaThumbnail.png" alt="Bringer Of The Moon Katana Thumbnail">
+                <figcaption>Bringer Of The Moon 99,99 EUR</figcaption>
+            </figure>
+            <figure>
+                <img src="/media/SinisterWoodThumbnail.png" alt="Sinister Wood Thumbnail">
+                <figcaption>Sinister Wood 49,99 EUR</figcaption>
             </figure>
         </section>
     </section>
