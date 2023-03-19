@@ -5,13 +5,13 @@
     <title>Home</title>
     <link rel="icon" type="image/x-icon" href="media/favicon.ico">
     <link rel="stylesheet" href="css/site.css">
-
+    <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
-<h1>Home Pagina</h1>
+<h1 class="hiddenTitle">Home Pagina</h1>
 <header>
     <nav>
-        <h2>Menu</h2>
+        <h2 class="hiddenTitle">Menu</h2>
         <ul>
             <li><img src="/media/ImgLogoDark.png" alt="Logo"></li>
             <li><a href="index.html">Home</a></li>
@@ -26,13 +26,13 @@
             <li><a href="html/FAQPagina.html">FAQ</a></li>
             <li><a href="html/ContactPagina.html">Contact</a></li>
         </ul>
-        <div><img src="/media/ImgBanner.png" alt="Banner"></div>
+        <img src="/media/ImgBanner.png" alt="Banner">
     </nav>
 </header>
 <main>
     <article>
-        <h2>Product</h2>
-        <section>
+        <h2 class="hiddenTitle">Product</h2>
+        <section id="Product">
             <h3>De Katana</h3>
             <p>Het katana-zwaard is een van de beroemdste wapens in de geschiedenis, en niet voor niets!
                 De Japanse samoerai gebruikten ze met groot effect in hun gevechten tegen andere legers.
@@ -44,7 +44,7 @@
                 over de hele wereld gemaakt.
                 Echter, een originele katana uit Japan die op traditionele wijze is gesmeed draagt de naam nihonto.</p>
         </section>
-        <section>
+        <section id="AboutMe">
             <h3>Over Mezelf</h3>
             <p>Welcome in mijn webshop. Ik ben Mark, een eerste jaar student in Toegepaste Informatica uit KDG. Ik ben
                 een Filipijn geinteriseerd in de cultuur van Japan, waaronder de katana's.
@@ -53,7 +53,7 @@
                 (Opgelet!: het bedrijf niet verantwoordelijk voor wat je met het product doet na het aankopen.)
             </p>
         </section>
-        <section>
+        <section id="WhyKatanas">
             <h3>Waarom Katana's</h3>
             <p>Katana's worden beschouwd als superieure wapens ten opzichte van andere zwaarden vanwege hun superieure
                 kracht en flexibiliteit, waardoor ze kunnen worden gebruikt in de krijgskunst van kendo.
@@ -64,12 +64,12 @@
                 gerespecteerde wapens ter wereld gemaakt.</p>
         </section>
         <figure>
-            <figcaption>Foto van een katana</figcaption>
             <img src="/media/ImgEnma.png" alt="Foto katana">
+            <figcaption>Enma uit One Piece</figcaption>
         </figure>
     </article>
 </main>
-<article>
+<article id="IDArticleReviews">
     <h2>Reviews</h2>
     <blockquote>Stelt je niet teleur
         <img src="/media/StarsFourAndHalf.png" alt="Rating Stars">
