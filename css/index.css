@@ -5,56 +5,69 @@ main article {
             "gAboutMe gWhyKatanas gFotoProduct";
 }
 
-#IDArticleReviews {
-    margin: -200px 0;
-    padding: 0 2.5em 1em 2.5em;
-}
-
-article section{
+article section {
     padding: 0 2.5em;
 }
 
-#Product{
+p {
+    opacity: 0.85;
+    text-shadow: black 1px 0 10px;;
+}
+
+#Product {
     grid-area: gProduct;
 }
 
-#AboutMe{
+#AboutMe {
     grid-area: gAboutMe;
 }
 
-#WhyKatanas{
+#WhyKatanas {
     grid-area: gWhyKatanas;
 }
 
 figure {
     grid-area: gFotoProduct;
+    background-color: #cb9bd0;
     text-align: center;
 }
 
-body > article{
+body > article {
     display: grid;
     grid-template-areas:
             "gReviews gReviews gReviews"
             "gReview1 gReview2 gReview3";
-    justify-content: left;
+    margin: -50px 0;
+    padding: 0 2.5em 1em 2.5em;
 }
 
-h2{
+h2 {
     grid-area: gReviews;
+    margin: 10px;
 }
 
-blockquote{
+blockquote {
     display: grid;
     grid-template-areas:
             "gQuote ."
             "gRatingStar gProfilePic";
+    border-radius: 15px;
+    padding: 10px;
+    width: 250px;
+    background-color: #af91a8;
+    opacity: 0.85;
+    place-items: end start;
 }
 
-blockquote > img{
-    place-self: center;
+blockquote > img {
     grid-area: gRatingStar;
 }
 
-cite{
+cite {
     grid-area: gProfilePic;
+    justify-self: end;
+}
+
+body{
+    background-image: url("../media/ImgBackgroundHomePagina2.png");
 }

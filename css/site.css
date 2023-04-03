@@ -7,12 +7,15 @@
 }
 
 body {
-    font-family: Calibri, serif;
+    font-family: Calibri, sans-serif;
+    font-weight: bold;
+    font-size: 1.3em;
+    color: white;
     margin: 0;
-    background-color: gainsboro;
+    /*background-color: gainsboro;*/
 }
 
-header nav > ul {
+#mainMenu {
     display: flex;
     padding: unset;
     margin: 0;
@@ -23,20 +26,32 @@ header nav > ul {
     background-size: cover;
 }
 
-header nav ul li {
-    display: inline-block;
+#mainMenu > li {
+    display: inline;
+/*    try , met selector als je niks erbij gaat leggen*/
 }
 
-header nav ul li ul {
-    padding: unset;
-    display: table-caption;
-}
-
-header nav ul li ul li {
+#mainMenu li.subMenu > ul {
+    padding: 0;
     display: none;
+    position: absolute;
+    top: 24px;
+    background-color: #af91a8;
+}
+
+#mainMenu li.subMenu ul li{
+    display: inline;
+}
+
+#mainMenu li.subMenu {
+    position: relative;
+}
+
+#mainMenu li.subMenu:hover > ul {
+    display: block;
 }
 
 header nav > img {
     display: block;
-    margin: 20px auto;
+    margin: 0 auto;
 }

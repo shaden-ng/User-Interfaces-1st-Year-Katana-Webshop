@@ -1,0 +1,68 @@
+body {
+    font-family: Calibri, sans-serif;
+    font-weight: bold;
+    font-size: 1.3em;
+    color: black; /*ni vergete weg te doen bij andere body*/
+    margin: 0;
+    background-color: #af91a8;
+}
+
+ol li+li:before {
+    content: "\2f";
+    margin: 10px;
+    text-align: center;
+}
+
+ol li {
+    display: inline;
+    margin: 0 auto;
+    padding: 0;
+}
+
+section{
+    display: inline-block;
+}
+
+article{
+    display: grid;
+    grid-template-areas:
+            "gFoto gProductAttributes gBtnBuy"
+            "gProductDesc gProductDesc gBtnBuy";
+}
+
+main{
+    margin: 20px;
+}
+
+#productFoto{
+    grid-area: gFoto;
+}
+
+div{
+    grid-area: gProductAttributes;
+}
+
+button{
+    grid-area: gBtnBuy ;
+}
+
+#productDesc{
+    grid-area: gProductDesc;
+}
+
+#productFoto figure img, figure{
+    display: inline;
+    margin: 0;
+}
+
+ul, li, dl, dt, dd{
+    display: inline;
+}
+
+ul{
+    padding: 0;
+}
+
+dd{
+    margin-inline-start: 0;
+}
