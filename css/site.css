@@ -10,9 +10,9 @@ body {
     font-family: Calibri, sans-serif;
     font-weight: bold;
     font-size: 1.3em;
-    color: white;
+    color: black;
     margin: 0;
-    /*background-color: gainsboro;*/
+    background-color: #af91a8;
 }
 
 #mainMenu {

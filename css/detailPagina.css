@@ -1,16 +1,12 @@
-body {
-    font-family: Calibri, sans-serif;
-    font-weight: bold;
-    font-size: 1.3em;
-    color: black; /*ni vergete weg te doen bij andere body*/
-    margin: 0;
-    background-color: #af91a8;
-}
-
-ol li+li:before {
+ol li + li:before {
     content: "\2f";
     margin: 10px;
     text-align: center;
+}
+
+ol {
+    padding: 0;
+    margin: 0 0 25px 0;
 }
 
 ol li {
@@ -19,50 +15,91 @@ ol li {
     padding: 0;
 }
 
-section{
+section {
     display: inline-block;
 }
 
-article{
+article {
     display: grid;
     grid-template-areas:
             "gFoto gProductAttributes gBtnBuy"
-            "gProductDesc gProductDesc gBtnBuy";
+            "gProductDesc gProductDesc gProductDesc";
+    justify-items: center;
+    margin-right: 30px;
 }
 
-main{
-    margin: 20px;
-}
-
-#productFoto{
-    grid-area: gFoto;
-}
-
-div{
+#samengetrokkenSections {
     grid-area: gProductAttributes;
+    justify-self: left;
+    display: flex;
+    flex-direction: column;
 }
 
-button{
-    grid-area: gBtnBuy ;
-}
-
-#productDesc{
-    grid-area: gProductDesc;
-}
-
-#productFoto figure img, figure{
+ul, li {
     display: inline;
+}
+
+p, figure {
     margin: 0;
 }
 
-ul, li, dl, dt, dd{
+li p {
+    background-color: white;
+}
+
+dl {
+    margin: 0;
+}
+
+dt {
+    float: left;
+}
+
+dt::after {
+    content: ":";
+}
+
+dd {
+    margin: 0 0 0 110px;
+    text-align: right;
+}
+
+#productNaam {
+    font-size: 2.5em;
+}
+
+#productPrijs{
+    font-size: 1.2em;
+}
+
+#productFoto {
+    grid-area: gFoto;
     display: inline;
 }
 
-ul{
-    padding: 0;
+#productDesc {
+    grid-area: gProductDesc;
 }
 
-dd{
-    margin-inline-start: 0;
+#productFoto {
+    grid-area: gFoto;
+}
+
+button {
+    grid-area: gBtnBuy;
+    background-color: #c7b2c2;
+    width: 200px;
+    height: 50px;
+    border-radius: 25px 0;
+    justify-self: end;
+}
+
+#flexContainer {
+    display: flex;
+    margin: 30px;
+}
+
+#onderhoudenAdvies {
+    width: 40%;
+    background-color: #7a6575;
 }
