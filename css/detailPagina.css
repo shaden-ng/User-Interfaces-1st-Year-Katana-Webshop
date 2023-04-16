@@ -1,3 +1,4 @@
+/*basic layout voor de breadcrumb*/
 ol li + li:before {
     content: "\2f";
     margin: 10px;
@@ -15,24 +16,13 @@ ol li {
     padding: 0;
 }
 
-section {
-    display: inline-block;
-}
-
+/*basic layout van detail pagina volgens wireframe*/
 article {
     display: grid;
     grid-template-areas:
-            "gFoto gProductAttributes gBtnBuy"
-            "gProductDesc gProductDesc gProductDesc";
+            "gFoto gProductAttributes"
+            "gProductDesc gProductDesc";
     justify-items: center;
-    margin-right: 30px;
-}
-
-#samengetrokkenSections {
-    grid-area: gProductAttributes;
-    justify-self: left;
-    display: flex;
-    flex-direction: column;
 }
 
 ul, li {
@@ -43,10 +33,24 @@ p, figure {
     margin: 0;
 }
 
+/*sections in 1 div gestoken zodat de background color (li p)
+van de p element over 2 sections loopt en eindigt op het
+einde van de 2 section (horizontaal)*/
+/*dit moest door de semantiek van mijn html*/
+#samengetrokkenSections {
+    grid-area: gProductAttributes;
+    margin: 0 30px;
+}
+
 li p {
     background-color: white;
 }
 
+#productSpecs{
+    width: 850px;
+}
+
+/*product specificaties layout*/
 dl {
     margin: 0;
 }
@@ -60,7 +64,6 @@ dt::after {
 }
 
 dd {
-    margin: 0 0 0 110px;
     text-align: right;
 }
 
@@ -74,7 +77,6 @@ dd {
 
 #productFoto {
     grid-area: gFoto;
-    display: inline;
 }
 
 #productDesc {
@@ -85,21 +87,23 @@ dd {
     grid-area: gFoto;
 }
 
+/*button layout*/
 button {
-    grid-area: gBtnBuy;
     background-color: #c7b2c2;
     width: 200px;
     height: 50px;
     border-radius: 25px 0;
-    justify-self: end;
+    position: relative;  /*rechts boven plaatsen*/
+    left: 50em;
+    bottom: 30em
 }
 
+/*onderhoud advies rechts zetten*/
 #flexContainer {
     display: flex;
     margin: 30px;
 }
 
 #onderhoudenAdvies {
-    width: 40%;
     background-color: #7a6575;
 }

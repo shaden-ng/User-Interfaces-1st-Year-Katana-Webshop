@@ -1,0 +1,69 @@
+main {
+    padding: 0 50px;
+}
+
+/*de producten naast elkaar zetten*/
+#categorie1, #categorie2, #categorie3 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em 4.5em;
+    margin: 2em 0 4em 0;
+}
+
+/*categorie namen boven de categorie zetten*/
+#categorieNaam1 {
+    position: absolute;
+    left: 2em;
+    top: 7em;
+    border: solid black;
+    padding: 0 20px;
+}
+
+#categorieNaam2 {
+    position: absolute;
+    left: 2em;
+    top: 27em;
+    border: solid black;
+    padding: 0 20px;
+}
+
+#categorieNaam3 {
+    position: absolute;
+    left: 2em;
+    top: 47em;
+    border: solid black;
+    padding: 0 20px;
+}
+
+/*productnamen en price netjes onder product foto en kleiner zetten*/
+h4 {
+    font-size: 16px;
+    margin: 0;
+}
+
+h4::after {
+    content: ":";
+}
+
+p {
+    font-size: 16px;
+    margin: 0;
+    text-align: right;
+}
+
+/*"producten" text naast categorie1 text zetten*/
+h2 {
+    display: block;
+    margin: 0;
+    position: absolute;
+    left: 17em;
+    top: 8.5em;
+    font-size: 1.1em;
+}
+
+/*filter plaats rechs op het scherm*/
+#filter {
+    position: absolute;
+    right: 5em;
+    top: 10em;
+}

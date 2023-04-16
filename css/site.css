@@ -6,6 +6,7 @@
     position: absolute;
 }
 
+/*basis look voor de site*/
 body {
     font-family: Calibri, sans-serif;
     font-weight: bold;
@@ -15,6 +16,7 @@ body {
     background-color: #af91a8;
 }
 
+/*basic look voor de menubar*/
 #mainMenu {
     display: flex;
     padding: unset;
@@ -26,21 +28,18 @@ body {
     background-size: cover;
 }
 
-#mainMenu > li {
+/*verwijder bolletjes van list items*/
+#mainMenu li.subMenu ul li, #mainMenu > li{
     display: inline;
-/*    try , met selector als je niks erbij gaat leggen*/
 }
 
+/*submenu verbergen en tonen bij hover */
 #mainMenu li.subMenu > ul {
     padding: 0;
     display: none;
     position: absolute;
     top: 24px;
     background-color: #af91a8;
-}
-
-#mainMenu li.subMenu ul li{
-    display: inline;
 }
 
 #mainMenu li.subMenu {
@@ -51,7 +50,25 @@ body {
     display: block;
 }
 
+/*center de banner*/
 header nav > img {
     display: block;
     margin: 0 auto;
+}
+
+.pageIndicator{
+    background-color: #af91a8;
+    padding: 7px 9px;
+    border-radius: 25px;
+}
+
+/*visualisatie hover bij main menu items*/
+#mainMenu li a:hover{
+    background-color: #7a6575;
+    border-radius: 10px;
+}
+
+#mainMenu li > a{
+    color: rebeccapurple;
+    text-decoration: unset;
 }

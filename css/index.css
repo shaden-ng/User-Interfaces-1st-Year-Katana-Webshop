@@ -1,3 +1,4 @@
+/*basis layout voor home pagina volgens wireframe*/
 main article {
     display: grid;
     grid-template-areas:
@@ -28,10 +29,10 @@ p {
 
 figure {
     grid-area: gFotoProduct;
-    background-color: #cb9bd0;
     text-align: center;
 }
 
+/*de 3 reviews naast elkaar zetten*/
 body > article {
     display: grid;
     grid-template-areas:
@@ -46,6 +47,19 @@ h2 {
     margin: 10px;
 }
 
+#review1{
+    grid-area: gReview1;
+}
+
+#review2{
+    grid-area: gReview2;
+}
+
+#review3{
+    grid-area: gReview3;
+}
+
+/*layout van 1 review*/
 blockquote {
     display: grid;
     grid-template-areas:
@@ -68,7 +82,8 @@ cite {
     justify-self: end;
 }
 
+/*Achtergrond foto en tekst omzetten naar wit*/
 body{
-    background-image: url("../media/ImgBackgroundHomePagina2.png");
+    background-image: url("../media/ImgBackgroundHomepagina.png");
     color: white;
 }
