@@ -1,0 +1,24 @@
+main {
+    padding: 20px 40px;
+}
+
+dt{
+    font-weight: lighter;
+}
+
+dd, dd > a{
+    margin: 0 0 3em 0;
+    color: rebeccapurple;
+    text-decoration: unset;
+}
+
+article{
+    display: flex;
+    justify-content: space-around;
+}
+
+
+iframe{
+    border: 5px solid #7a6575;
+    border-radius: 25px;
+}
