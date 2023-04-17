@@ -27,6 +27,7 @@ article {
 
 ul, li {
     display: inline;
+    padding: 0;
 }
 
 p, figure {
@@ -51,20 +52,23 @@ li p {
 }
 
 /*product specificaties layout*/
-dl {
+dl{
+    display: flex;
+    flex-flow: row wrap;
     margin: 0;
 }
 
 dt {
-    float: left;
-}
-
-dt::after {
-    content: ":";
+    flex-basis: 21%;
 }
 
 dd {
     text-align: right;
+    flex-basis: 74%;
+}
+
+dt::after {
+    content: ":";
 }
 
 #productNaam {
