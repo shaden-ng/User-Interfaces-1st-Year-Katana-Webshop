@@ -31,14 +31,23 @@
     </nav>
 </header>
 <main>
+    <input class="hiddenTitle" type="checkbox" id="rood">
+    <input class="hiddenTitle" type="checkbox" id="geel">
+    <input class="hiddenTitle" type="checkbox" id="groen">
+    <input class="hiddenTitle" type="checkbox" id="blauw">
+    <input class="hiddenTitle" type="checkbox" id="overige">
+    <input class="hiddenTitle" type="checkbox" id="alles" checked>
+
     <section id="filter">
         <h2 class="hiddenTitle">Filter</h2>
-        <label id="naam">Saya kleur:</label>
-        <label><input type="checkbox" name="rood">Rood</label>
-        <label><input type="checkbox" name="geel">Geel</label>
-        <label><input type="checkbox" name="groen">Groen</label>
-        <label><input type="checkbox" name="blauw">Blauw</label>
-        <label><input type="checkbox" name="overige">Overige</label>
+        <label>Saya kleur:</label>
+        <label class="costumeCheckbox rood" for="rood">Rood</label>
+        <span class="checkmark"></span>
+        <label class="costumeCheckbox geel" for="geel">Geel</label>
+        <label class="costumeCheckbox groen" for="groen">Groen</label>
+        <label class="costumeCheckbox blauw" for="blauw">Blauw</label>
+        <label class="costumeCheckbox overige" for="overige">Overige</label>
+        <label class="costumeCheckbox alles" for="alles">Alles</label>
     </section>
     <article>
         <h2>Producten</h2>
@@ -46,7 +55,7 @@
             <!--1STE CATEGORIE-->
             <h3>Shinken / Scherp blad</h3>
             <div id="shinken">
-                <section id="itemRedDragon">
+                <section class="rood alles" id="itemRedDragon">
                     <img src="/media/thumbnails/RedDragonKatanaThumbnail.png" alt="Red Dragon Thumbnail"
                          usemap="#image-map-red-dragon">
                     <map name="image-map-red-dragon">
@@ -55,7 +64,7 @@
                     <h4>Red Dragon</h4>
                     <p>19999,99 EUR</p>
                 </section>
-                <section id="itemDesiresDeflector">
+                <section class="overige alles" id="itemDesiresDeflector">
                     <img src="/media/thumbnails/DesiresDeflectorKatanaThumbnail.png" alt="Desire's Deflector Thumbnail"
                          usemap="#image-map-desires-deflector">
                     <map name="image-map-desires-deflector">
@@ -64,7 +73,7 @@
                     <h4>Desire's Deflector</h4>
                     <p>29999,99 EUR</p>
                 </section>
-                <section id="itemGreenInferno">
+                <section class="groen alles" id="itemGreenInferno">
                     <img src="/media/thumbnails/GreenInfernoKatanaThumbnail.png" alt="Green Inferno Thumbnail"
                          usemap="#image-map-green-inferno">
                     <map name="image-map-green-inferno">
@@ -73,25 +82,25 @@
                     <h4>Green Inferno</h4>
                     <p>10999,99 EUR</p>
                 </section>
-                <section id="itemBurningSunStrike">
+                <section class="geel overige alles" id="itemBurningSunStrike">
                     <img src="/media/thumbnails/BurningSunStrikeKatanaThumbnail.png"
                          alt="Burning Sun Strike Katana Thumbnail">
                     <h4>Burning Sun Strike</h4>
                     <p>10999,99 EUR</p>
                 </section>
-                <section id="itemCorruptedGaurdian">
+                <section class="geel overige alles" id="itemCorruptedGaurdian">
                     <img src="/media/thumbnails/CorruptedGaurdianKatanaThumbnail.png"
                          alt="Corrupted Gaurdian Katana Thumbnail">
                     <h4>Corrupted Gaurdian</h4>
                     <p>29999,99 EUR</p>
                 </section>
-                <section id="itemHonorsCall">
+                <section class="rood alles" id="itemHonorsCall">
                     <img src="/media/thumbnails/HonorsCallKatanaThumbnail.png"
                          alt="Honor's Call Katana Thumbnail">
                     <h4>Honor's Call</h4>
                     <p>5999,99 EUR</p>
                 </section>
-                <section id="itemPurifier">
+                <section class="overige alles" id="itemPurifier">
                     <img src="/media/thumbnails/PurifierKatanaThumbnail.png"
                          alt="Purifier Katana Thumbnail">
                     <h4>Purifier</h4>
@@ -103,47 +112,47 @@
             <!--2DE CATEGORIE-->
             <h3>Iaito / ongeslepen blad</h3>
             <div id="iaito">
-                <section>
+                <section class="blauw overige alles">
                     <img src="/media/thumbnails/StormBreakerKatanaThumbnail.png" alt="Storm Breaker Katana Thumbnail">
                     <h4>Storm Breaker</h4>
                     <p>349,99 EUR</p>
                 </section>
-                <section>
+                <section class="overige alles">
                     <img src="/media/thumbnails/DemonConquerorKatanaThumbnail.png"
                          alt="Demon Conqueror Katana Thumbnail">
                     <h4>Demon Conqueror</h4>
                     <p>999,99 EUR</p>
                 </section>
-                <section>
+                <section class="overige alles">
                     <img src="/media/thumbnails/EnmaZoroKatanaThumbnail.png" alt="Enma Zoro Katana Thumbnail">
                     <h4>Enma Zoro</h4>
                     <p>199,99 EUR</p>
                 </section>
-                <section>
+                <section class="blauw alles">
                     <img src="/media/thumbnails/ThunderDoombladeKatanaThumbnail.png"
                          alt="Thunder Doomblade Katana Thumbnail">
                     <h4>Thunder Doomblade</h4>
                     <p>249,99 EUR</p>
                 </section>
-                <section>
+                <section class="overige alles">
                     <img src="/media/thumbnails/IsshoFujitoraKatanaThumbnail.png"
                          alt="Issho Fujitora Katana Thumbnail">
                     <h4>Issho Fujitora</h4>
                     <p>199,99 EUR</p>
                 </section>
-                <section>
+                <section class="blauw alles">
                     <img src="/media/thumbnails/EndOfTheWorldKatanaThumbnail.png"
                          alt="End Of The World Katana Thumbnail">
                     <h4>End Of The World</h4>
                     <p>599,99 EUR</p>
                 </section>
-                <section>
+                <section class="overige alles">
                     <img src="/media/thumbnails/WinterNightKatanaThumbnail.png"
                          alt="Winter Night Katana Thumbnail">
                     <h4>Winter Night</h4>
                     <p>399,99 EUR</p>
                 </section>
-                <section>
+                <section class="overige alles">
                     <img src="/media/thumbnails/InfinityEdgeKatanaThumbnail.png"
                          alt="Infinity Edge Katana Thumbnail">
                     <h4>Infinity Edge</h4>
@@ -155,29 +164,29 @@
             <!--3DE CATEGORIE-->
             <h3>bokken / houten blad</h3>
             <div id="bokken">
-                <section>
+                <section class="blauw alles">
                     <img src="/media/thumbnails/BringerOfTheMoonKatanaThumbnail.png"
                          alt="Bringer Of The Moon Katana Thumbnail">
                     <h4>Bringer Of The Moon</h4>
                     <p>99,99 EUR</p>
                 </section>
-                <section>
+                <section class="overige alles">
                     <img src="/media/thumbnails/SinisterWoodThumbnail.png" alt="Sinister Wood Thumbnail">
                     <h4>Sinister Wood </h4>
                     <p>49,99 EUR</p>
                 </section>
-                <section>
+                <section class="overige alles">
                     <img src="/media/thumbnails/GoldenSnowKatanaThumbnail.png" alt="Golden Snow Katana Thumbnail">
                     <h4>Golden Snow</h4>
                     <p>69,99 EUR</p>
                 </section>
-                <section>
+                <section class="overige alles">
                     <img src="/media/thumbnails/UnfaithfulGeishaKatanaThumbnail.png"
                          alt="Unfaithful Geisha Katana Thumbnail">
                     <h4>Unfaithful Geisha</h4>
                     <p>69,99 EUR</p>
                 </section>
-                <section>
+                <section class="blauw overige alles">
                     <img src="/media/thumbnails/ForestDumpKatanaThumbnail.png"
                          alt="Forest Dump Katana Thumbnail">
                     <h4>Forest Dump</h4>

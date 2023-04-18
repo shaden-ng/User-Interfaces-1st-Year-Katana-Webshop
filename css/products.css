@@ -39,8 +39,46 @@ h2 {
     font-size: 1.1em;
 }
 
+/*filter werking*/
+section section{
+    display: none;
+}
+
+input#rood:checked ~ article section div section.rood,
+input#geel:checked ~ article section div section.geel,
+input#groen:checked ~ article section div section.groen,
+input#blauw:checked ~ article section div section.blauw,
+input#overige:checked ~ article section div section.overige,
+input#alles:checked ~ article section div section.alles{
+    display: initial;
+}
+
+/*omdat we de default checkbox icoon verbergen maar
+ik zou hem graag eigenlijk willen houden maak ik mijn eigen
+checkbox*/
+.costumeCheckbox::before{
+    content: ""; /*we gebruiken dit puur om het before element te tonen*/
+    background-color: #fafafa;
+    border: 3px solid black;
+    padding: 9px; /*dit gebruiken we voor de groote van de checkbox*/
+    border-radius: 5px;
+    display: inline-block; /*we gebruiken dit als een soort aspect ratio lock zodat het mooi een vierkant blijft*/
+    margin: -5px 5px; /*om de checkbox te alignen met de overeenkomende text ernaast*/
+}
+
+/*de bovenste code is wanneer de checkbox passief is*
+/*de onderste stuk code is een checkbox indicatie om te tonen dat het actief is*/
+input#rood:checked ~ section label.rood::before,
+input#geel:checked ~ section label.geel::before,
+input#groen:checked ~ section label.groen::before,
+input#blauw:checked ~ section label.blauw::before,
+input#overige:checked ~ section label.overige::before,
+input#alles:checked ~ section label.alles::before{
+    background-color: teal;
+}
+
 /*plaats de filter rechts op het scherm*/
-#filter {
-    margin-left: 890px;
-    margin-bottom: -47px;
+#filter{
+    margin-bottom: -50px;
+    margin-left: 750px;
 }

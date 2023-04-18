@@ -35,11 +35,12 @@ body {
 
 /*submenu verbergen en tonen bij hover */
 #mainMenu li.subMenu > ul {
-    padding: 0;
+    padding: 0 5px;
     display: none;
     position: absolute;
     top: 24px;
     background-color: #af91a8;
+    border: 3px solid black;
 }
 
 #mainMenu li.subMenu {
