@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Personaliseering</title>
+    <link rel="icon" type="image/x-icon" href="../media/favicon.ico">
+    <link rel="stylesheet" href="../css/site.css">
+    <link rel="stylesheet" href="../css/personaliseering.css">
+    <script src="../javascript/form_validation.js" defer></script>
+</head>
+<body>
+<h1 class="hiddenTitle">Personaliseering Pagina</h1>
+<header>
+    <nav>
+        <h2 class="hiddenTitle">Menu</h2>
+        <ul id="mainMenu">
+            <li><img src="/media/ImgLogoDark.png" alt="Logo"></li>
+            <li><a href="../index.html">Home</a></li>
+            <li class="subMenu"><a href="ProductenPagina.html">Producten</a>
+                <ul>
+                    <li><a href="ProductenPagina.html#categorie1">Shinken</a></li>
+                    <li><a href="ProductenPagina.html#categorie2">Iaito</a></li>
+                    <li><a href="ProductenPagina.html#categorie3">Bokken</a></li>
+                </ul>
+            </li>
+            <li><a class="pageIndicator" href="PersonaliseeringPagina.html">Personalisering</a></li>
+            <li><a href="FAQPagina.html">FAQ</a></li>
+            <li><a href="ContactPagina.html">Contact</a></li>
+        </ul>
+        <img src="/media/ImgBanner.png" alt="Banner">
+    </nav>
+</header>
+<main>
+    <span id="errorMsg"></span>
+    <form action="BevestigingsPagina.html" method="get">
+        <fieldset id="klantContact">
+            <legend>Contact</legend>
+            <label for="inputEmail" id="textEmail" class="required">E-mail</label><input type="email" id="inputEmail"
+                                                                                         class="boxEmail"
+                                                                                         name="email" required>
+            <label for="gsm">Tel.</label><input type="tel" id="gsm" name="tel">
+        </fieldset>
+        <fieldset id="levering">
+            <legend>Leveringsadres</legend>
+            <label class="required" for="inputVoornaam" id="textVoornaam">Voornaam</label><input type="text"
+                                                                                                 id="inputVoornaam"
+                                                                                                 name="voornaam" required>
+            <label class="required" for="inputNaam" id="textNaam">Naam</label><input type="text" id="inputNaam"
+                                                                                     name="naam" required>
+            <label class="required" for="boxAdres" id="textAdres">Adres</label><input type="text" id="boxAdres"
+                                                                                      name="adres" required>
+            <label for="boxOptioneelToevoeging" id="textOptioneel">Appartement, suite, etc</label><input type="text"
+                                                                                                         id="boxOptioneelToevoeging"
+                                                                                                         name="optioneelToevoeging">
+            <label class="required" for="boxPostalCode" id="textPost">Postcode</label><input type="number"
+                                                                                             id="boxPostalCode"
+                                                                                             name="postalCode"
+                                                                                             min="1000" max="9992" required>
+            <label class="required" for="boxStad" id="textCity">Stad</label><input type="text" id="boxStad" name="stad" required>
+            <label id="textVerzendMethode">Verzend methode</label>
+            <label class="colon" for="boxStandaard" id="textStandaard">Standaard verzending</label><input type="radio"
+                                                                                                          id="boxStandaard"
+                                                                                                          name="verzendingMethode"
+                                                                                                          value="standaard"
+                                                                                                          checked>
+            <label class="colon" for="boxSnel" id="textSnel">Snelle verzending</label><input type="radio" id="boxSnel"
+                                                                                             name="verzendingMethode"
+                                                                                             value="snel">
+        </fieldset>
+        <fieldset id="personaliseering">
+            <legend>Personaliseering</legend>
+            <label class="required" for="boxProductKeuze" id="textProductKeuze">Product</label>
+            <select name="productKeuze" id="boxProductKeuze" required>
+                <option disabled selected value class="disableOption"> -- selecteer een product --</option>
+                <option value="RedDragon">Red Dragon</option>
+                <option value="DesiresDeflector">Desire's Deflector</option>
+                <option value="GreenInferno">Green Inferno</option>
+            </select>
+            <label class="required" for="boxEngraving" id="textEngraving">Text ingraving</label><textarea
+                id="boxEngraving"
+                name="textEngraving" maxlength="20" required></textarea>
+            <label for="boxSageoColor" id="textSageoColor">Sageo kleur</label><input type="color" id="boxSageoColor"
+                                                                                     value="#6694FF" name="sageoKleur">
+            <label class="required" for="boxAantal" id="textAantal">Aantal</label><input type="number" id="boxAantal"
+                                                                                         min="1"
+                                                                                         name="aantal" required>
+            <label class="required" for="boxFile" id="textSticker">Costum Sticker</label><input type="file" id="boxFile"
+                                                                                                accept=".png"
+                                                                                                name="stickerAfbeelding" required>
+            <button type="submit" id="submit">Verzend</button>
+        </fieldset>
+    </form>
+</main>
+</body>
+</html>

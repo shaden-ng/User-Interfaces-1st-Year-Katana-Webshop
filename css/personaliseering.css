@@ -1,0 +1,221 @@
+main {
+    margin: 0 100px 50px 100px;
+}
+
+input{
+    border-radius: 25px;
+    padding-left: 10px;
+}
+
+legend{
+    font-weight: Bolder;
+
+}
+
+#boxEngraving{
+    resize: none;
+    font-size: 75px;
+    text-align: center;
+    /*font-family: ;*/
+}
+
+fieldset {
+    background-color: #7a6575;
+    border-radius: 0 25px 25px 25px;
+    border: black double 5px;
+    font-weight: lighter;
+}
+
+#klantContact {
+    display: flex;
+    justify-content: space-between;
+}
+
+#textEmail {
+    flex-basis: 10%;
+}
+
+.required::after{
+    content: "*";
+    color: darkred;
+}
+
+.boxEmail {
+    flex-basis: 60%;
+}
+
+.colon::after {
+    content: ": ";
+}
+
+
+#levering {
+    display: grid;
+    grid-template-areas:
+            "gTextVoornaam gBoxVoornaam gTextNaam gBoxNaam gBoxNaam"
+            "gTextAdres gBoxAdres gBoxAdres gBoxAdres gBoxAdres"
+            "gTextAppartmentSuite gBoxAppartmentSuite gBoxAppartmentSuite gBoxAppartmentSuite gBoxAppartmentSuite"
+            "gTextPost gBoxPost gTextCity gBoxCity gBoxCity"
+            "gTextVerzendMethode gTextStandaard gBoxStandaard gTextSnel gBoxSnel";
+}
+
+.disableOption {
+    display: none;
+}
+
+#textVoornaam {
+    grid-area: gTextVoornaam;
+}
+
+#inputVoornaam {
+    grid-area: gBoxVoornaam;
+}
+
+#textNaam {
+    grid-area: gTextNaam;
+    justify-self: end;
+}
+
+#inputNaam {
+    grid-area: gBoxNaam;
+    width: 35em;
+    justify-self: end;
+
+}
+
+#textAdres {
+    grid-area: gTextAdres;
+}
+
+#boxAdres {
+    grid-area: gBoxAdres;
+}
+
+#textOptioneel {
+    grid-area: gTextAppartmentSuite;
+}
+
+#boxOptioneelToevoeging {
+    grid-area: gBoxAppartmentSuite;
+}
+
+#textPost {
+    grid-area: gTextPost;
+}
+
+#boxPostalCode {
+    grid-area: gBoxPost;
+}
+
+#textCity {
+    grid-area: gTextCity;
+    justify-self: end;
+}
+
+#boxStad {
+    grid-area: gBoxCity;
+    width: 35em;
+    justify-self: end;
+}
+
+#textVerzendMethode {
+    grid-area: gTextVerzendMethode;
+}
+
+#textStandaard {
+    grid-area: gTextStandaard;
+    justify-self: end;
+}
+
+#boxStandaard {
+    grid-area: gBoxStandaard;
+}
+
+#textSnel {
+    grid-area: gTextSnel;
+    justify-self: end;
+}
+
+#boxSnel {
+    grid-area: gBoxSnel;
+
+}
+
+#personaliseering {
+    display: grid;
+    grid-template-areas:
+            "gTextProduct gBoxProduct"
+            "gTextEngraving gTextEngraving"
+            "gBoxEngraving gBoxEngraving"
+            "gTextSageoColor gBoxSageoColor"
+            "gTextAantal gBoxAantal"
+            "gTextSticker gBoxFile"
+            ". gSubmit";
+}
+
+#textProductKeuze {
+    grid-area: gTextProduct;
+}
+
+#boxProductKeuze {
+    grid-area: gBoxProduct;
+}
+
+#textEngraving {
+    grid-area: gTextEngraving;
+}
+
+#boxEngraving {
+    grid-area: gBoxEngraving;
+    margin-bottom: 10px;
+}
+
+#textSageoColor {
+    grid-area: gTextSageoColor;
+    justify-self: end;
+}
+
+#boxSageoColor {
+    grid-area: gBoxSageoColor;
+    border-radius: 0;
+    border-width: 2px;
+    padding: 0;
+    margin-left: 10px;
+}
+
+#textAantal {
+    grid-area: gTextAantal;
+    justify-self: end;
+}
+
+#boxAantal {
+    grid-area: gBoxAantal;
+    border-radius: initial;
+    padding: 0 10px;
+    width: 30px;
+    margin-left: 9px;
+}
+
+#textSticker{
+    grid-area: gTextSticker;
+    justify-self: end;
+}
+
+#boxFile{
+    grid-area: gBoxFile;
+}
+
+#submit {
+    grid-area: gSubmit;
+    width: 200px;
+    height: 25px;
+    justify-self: end;
+}
+
+#errorMsg{
+    color: darkred;
+}
+
+.validinput{
+    background-color: #00A36C;
+}

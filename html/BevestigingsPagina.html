@@ -3,31 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <title>Bevestiging</title>
+    <link rel="icon" type="image/x-icon" href="../media/favicon.ico">
+    <link rel="stylesheet" href="../css/site.css">
+    <link rel="stylesheet" href="../css/bevestiging.css">
+    <script src="../javascript/form_result.js" defer></script>
 </head>
 <body>
-<h1>Bevestigingspagina</h1>
+<h1 class="hiddenTitle">Bevestigings Pagina</h1>
 <header>
-  <nav>
-    <h2 class="hiddenTitle">Menu</h2>
-    <ul id="mainMenu">
-      <li><img src="/media/ImgLogoDark.png" alt="Logo"></li>
-      <li><a class="pageIndicator" href="../index.html">Home</a></li>
-      <li class="subMenu"><a href="ProductenPagina.html">Producten</a>
-        <ul>
-          <li><a href="ProductenPagina.html#categorie1">Shinken</a></li>
-          <li><a href="ProductenPagina.html#categorie2">Iaito</a></li>
-          <li><a href="ProductenPagina.html#categorie3">Bokken</a></li>
+    <nav>
+        <h2 class="hiddenTitle">Menu</h2>
+        <ul id="mainMenu">
+            <li><img src="/media/ImgLogoDark.png" alt="Logo"></li>
+            <li><a href="../index.html">Home</a></li>
+            <li class="subMenu"><a href="ProductenPagina.html">Producten</a>
+                <ul>
+                    <li><a href="ProductenPagina.html#categorie1">Shinken</a></li>
+                    <li><a href="ProductenPagina.html#categorie2">Iaito</a></li>
+                    <li><a href="ProductenPagina.html#categorie3">Bokken</a></li>
+                </ul>
+            </li>
+            <li><a class="pageIndicator" href="PersonaliseeringPagina.html">Personalisering</a></li>
+            <li><a href="FAQPagina.html">FAQ</a></li>
+            <li><a href="ContactPagina.html">Contact</a></li>
         </ul>
-      </li>
-      <li><a href="">Personalisering</a></li>
-      <li><a href="FAQPagina.html">FAQ</a></li>
-      <li><a href="ContactPagina.html">Contact</a></li>
-    </ul>
-    <img src="/media/ImgBanner.png" alt="Banner">
-  </nav>
+        <img src="/media/ImgBanner.png" alt="Banner">
+    </nav>
 </header>
 <main>
-<p>tesssssssssssssst</p>
+    <article>
+        <h2>Uw gegevens</h2>
+        <p class="fieldsetCategorie">Contact</p>
+        <p>E-mail<span id="emailValue"></span></p>
+        <p>Tel.<span id="telValue"></span></p>
+        <p class="fieldsetCategorie">Levering</p>
+        <p id="textVoornaam">Voornaam<span id="voornaamValue"></span></p>
+        <p id="textNaam">Naam<span id="naamValue"></span></p>
+        <p id="textAdres">Adres<span id="adresValue"></span></p>
+        <p id="textOptioneel">Appartement, suite, etc<span id="optioneelValue"></span></p>
+        <p id="textPost">Postcode<span id="postValue"></span></p>
+        <p id="textCity">Stad<span id="cityValue"></span></p>
+        <p id="textVerzendMethode">Verzend methode<span id="verzendMethodeValue"></span></p>
+        <p class="fieldsetCategorie">Personaliseering</p>
+        <p id="textProductKeuze">Product<span id="productKeuzeValue"></span></p>
+        <p id="textEngraving">Text ingraving<span id="textEngravingValue"></span></p>
+        <p id="textSageoColor">Sageo kleur<span id="sageoColorValue"></span></p>
+        <p id="textAantal">Aantal<span id="aantalValue"></span></p>
+        <p id="textSticker">Costum Sticker<span id="StickerValue"></span></p>
+    </article>
 </main>
 </body>
 </html>

@@ -1,0 +1,21 @@
+main{
+    margin: 50px;
+}
+
+
+.fieldsetCategorie{
+    margin: 0 50px;
+}
+
+p{
+    display: block;
+    margin: 0 100px;
+}
+
+span::before{
+    content: ": ";
+}
+
+span{
+    font-weight: lighter;
+}
