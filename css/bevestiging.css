@@ -19,3 +19,27 @@ span::before{
 span{
     font-weight: lighter;
 }
+
+#fiche{
+    background-color: #7a6575;
+    padding: 0 50px;
+    border-radius: 50px;
+}
+
+#fiche p {
+    font-weight: lighter;
+}
+
+main{
+    display: flex;
+}
+
+#fiche img{
+    border: 5px solid #af91a8;
+    border-radius: 20px ;
+    display: block;
+    margin: 0 auto;
+}
+#fiche h2{
+    text-align: center;
+}
