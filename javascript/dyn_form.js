@@ -1,14 +1,17 @@
-let selectElement = document.getElementById("boxProductKeuze");
-for (const categorieObj of productenLijst) {
-    let option = document.createElement("option");
-    option.textContent = `-----${categorieObj.categorie}-----`
-    selectElement.appendChild(option);
-    option.disabled = true;
-    // Iterate over each product in the category
-    for (const productObj of categorieObj.producten) {
-        let option = document.createElement("option");
-        option.textContent = `${productObj.naam}`;
-        option.value = `${productObj.naam}`;
-        selectElement.appendChild(option);
+
+function init() {
+    let selectElement = document.getElementById("boxProductKeuze");
+    for (const categorieObj of productenLijst) {
+        let optGroup = document.createElement("optgroup");
+        optGroup.label = `${categorieObj.categorie}`
+        selectElement.appendChild(optGroup);
+        for (const productObj of categorieObj.producten) {
+            let option = document.createElement("option");
+            option.textContent = `${productObj.naam}`;
+            option.value = `${productObj.naam}`;
+            optGroup.appendChild(option);
+        }
     }
 }
+
+init()

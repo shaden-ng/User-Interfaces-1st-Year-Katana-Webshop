@@ -1,5 +1,7 @@
-const gegevensEl = document.getElementById("gegevens");
-const html = `
+function addHTML() {
+    const gegevensEl = document.getElementById("gegevens");
+
+    const html = `
 <article id="fiche">
 <h2>Product Fiche</h2>
 <img src="../media/${getProduct().img}" alt="${getProduct().naam}"/>
@@ -9,9 +11,12 @@ const html = `
 <p>Detail Pagina: <a href="../html/${getProduct().detailpagina}">Click hier</a></p>
 <p>Beschrijving: ${getProduct().beschrijving}</p>
 </article>`
-;
+    ;
 
-gegevensEl.insertAdjacentHTML('afterend', html);
+    gegevensEl.insertAdjacentHTML('afterend', html);
+}
+
+addHTML();
 
 function getProduct() {
     const query = window.location.search;

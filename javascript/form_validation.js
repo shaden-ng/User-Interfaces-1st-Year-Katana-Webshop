@@ -1,14 +1,12 @@
-const voornaamEl = document.getElementById("inputVoornaam");
-const naamEl = document.getElementById("inputNaam");
-const emailEl = document.getElementById("inputEmail");
-const errorMsgEl = document.getElementById("errorMsg");
-
 const regexTemplate = new RegExp("^(?!\\s).+(?<!\\s)$");
 
-window.addEventListener("load",(event) =>init());
+initValidation();
 
+function initValidation(){
+    const voornaamEl = document.getElementById("inputVoornaam");
+    const naamEl = document.getElementById("inputNaam");
+    const emailEl = document.getElementById("inputEmail");
 
-function init(){
     voornaamEl.addEventListener("blur", event =>{
         validatieVoorNaam();
     });
@@ -36,8 +34,11 @@ function init(){
 
 }
 function validatieVoorNaam() {
-     if(regexTemplate.test(voornaamEl.value)){
-         console.log(voornaamEl.classList);
+    const voornaamEl = document.getElementById("inputVoornaam");
+    const errorMsgEl = document.getElementById("errorMsg");
+
+    if(regexTemplate.test(voornaamEl.value)){
+         errorMsgEl.innerText = "";
          voornaamEl.classList.add("validinput");
          return true;
     }else{
@@ -47,6 +48,9 @@ function validatieVoorNaam() {
     }
 }
 function validatieNaam() {
+    const naamEl = document.getElementById("inputNaam");
+    const errorMsgEl = document.getElementById("errorMsg");
+
     if(regexTemplate.test(naamEl.value)){
         errorMsgEl.innerText = "";
         naamEl.classList.add("validinput");
@@ -60,6 +64,9 @@ function validatieNaam() {
 
 function validatieEmail(){
     const regexTemplateEmail = new RegExp("^[A-Za-z]+.[A-Za-z]+@(student.)?kdg.be$");
+    const emailEl = document.getElementById("inputEmail");
+    const errorMsgEl = document.getElementById("errorMsg");
+
     if(regexTemplateEmail.test(emailEl.value)){
         errorMsgEl.innerText = "";
         emailEl.classList.add("validinput");
